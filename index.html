@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Unique Design</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="container nav-container">
+      <div class="logo">
+        <div class="logo-circle"></div>
+        Portfolio
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-buttons">
+        <a href="#hire" class="btn btn-hire">Hire Me</a>
+        <a href="#download" class="btn btn-hire">Download CV</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <div class="container hero-container glass-box">
+      <div class="hero-text">
+        <p class="kicker">Hello, it’s me</p>
+        <h1 class="section-title">Artist <span>Nemo</span><br/>I’m a Designer</h1>
+        <p class="subtitle">I’m a student passionate about branding, illustration, and UI design. I craft bold identities and crisp visuals with a clean, modern style.</p>
+        <div class="cta">
+          <a class="btn btn-hire" href="#gallery"><i class="fa-solid fa-images"></i> View Work</a>
+          <a class="btn btn-hire" href="#contact"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+        </div>
+        <div class="social">
+          <a class="icon-btn" href="#"><i class="fab fa-linkedin"></i></a>
+          <a class="icon-btn" href="#"><i class="fab fa-github"></i></a>
+          <a class="icon-btn" href="#"><i class="fab fa-instagram"></i></a>
+          <a class="icon-btn" href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="avatar">
+        <div class="ring"></div>
+        <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=800&auto=format&fit=crop" alt="Avatar"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container glass-box">
+      <h1 class="section-title">Technical <span>Skills</span></h1>
+      <p>Showcase of skills with progress bars or badges.</p>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications">
+    <div class="container glass-box">
+      <h1 class="section-title">My <span>Certifications</span></h1>
+      <p>Certification cards styled with glassmorphism.</p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">Our <span>Services</span></h2>
+      <div class="grid">
+        <article class="card">
+          <i class="ic fa-solid fa-pen-nib"></i>
+          <h3>Logo Design</h3>
+          <p>Strategic identity systems: logos, marks, and brand guidelines.</p>
+        </article>
+        <article class="card">
+          <i class="ic fa-solid fa-bullhorn"></i>
+          <h3>Brand Identity</h3>
+          <p>Complete branding kits: color, typography, art direction.</p>
+        </article>
+        <article class="card">
+          <i class="ic fa-solid fa-code"></i>
+          <h3>Web & Social</h3>
+          <p>UI layouts, cover art, and post templates optimized for engagement.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <div class="container">
+      <h2 class="section-title">Latest <span>Work</span></h2>
+      <div class="grid gallery-grid">
+        <div class="shot"><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?q=80&w=1200&auto=format&fit=crop" alt="Work 1"/></div>
+        <div class="shot"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Work 2"/></div>
+        <div class="shot"><img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?q=80&w=1200&auto=format&fit=crop" alt="Work 3"/></div>
+        <div class="shot"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?q=80&w=1200&auto=format&fit=crop" alt="Work 4"/></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <div class="contact-container">
+        <div class="contact-card">
+          <div class="orbit">
+            <div class="orbit-icon"><i class="fas fa-envelope"></i></div>
+            <div class="orbit-icon"><i class="fas fa-phone"></i></div>
+            <div class="orbit-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="orbit-icon"><i class="fas fa-clock"></i></div>
+          </div>
+        </div>
+        <form class="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" placeholder=" ">
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder=" ">
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" placeholder=" "></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-hire">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="social-links">
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+      <p>&copy; 2025 Your Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scrollTopBtn"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
