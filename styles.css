@@ -68,3 +68,21 @@
   object-fit: cover;
   display: block;
 }
+body {
+  background-color: #0f1a1a;
+  background-image: radial-gradient(
+    circle at top left,
+    rgba(255,106,0,0.15) 0%,
+    transparent 40%
+  ),
+  radial-gradient(
+    circle at bottom right,
+    rgba(255,106,0,0.1) 0%,
+    transparent 50%
+  );
+  color: var(--white);
+  line-height: 1.6;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
